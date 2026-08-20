@@ -1,0 +1,12 @@
+{
+  "name": "sasti-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Engineering Portfolio - Sasti Ramanathan A | Mechatronics Engineer specializing in Robotics, Automation, and AI-integrated systems",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  },
+  "keywords": ["portfolio", "mechatronics", "robotics", "automation", "engineering", "ai", "iot"],
+  "author": "Sasti Ramanathan A",
+  "license": "MIT"
+}

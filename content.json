@@ -1,0 +1,287 @@
+{
+    "hero": {
+        "name": "SASTI RAMANATHAN A",
+        "subtitle": "Mechatronics Engineer · Robotics · IoT · Automation · QA/QC (Quality Inspection)"
+    },
+
+    "about": {
+        "name": "Sasti Ramanathan A",
+        "degree": "B.E. Mechatronics Engineering",
+        "period": "2023 – 2027",
+        "college": "Kamaraj College of Engineering and Technology",
+        "location": "Virudhunagar, Tamil Nadu",
+        "aggregate": "75.6%",
+        "focus": "Robotics, Automation, Control Systems, AI Integration, Industrial Mechatronics"
+    },
+
+    "skills": [
+        "Robotics",
+        "IoT (Hardware + Software Integration)",
+        "PLC (Mitsubishi)",
+        "Sensors and Actuators",
+        "CAD Design",
+        "Blender (Technical Design & Animation)",
+        "Automation Systems",
+        "Python",
+        "QA/QC (Quality Inspection)"
+    ],
+
+    "projects": [
+        {
+            "name": "Tomato Harvesting Robot (THR)",
+            "period": "Team Leader · Jan – Apr 2026",
+            "image": "assets/images/pflo/Tomato harvesting robot.png",
+            "description": "Led a student team to design and build an autonomous tomato-harvesting robot integrating computer vision, depth sensing, robotic manipulation and ROS-based control. The system used YOLOv8 for tomato detection and Intel RealSense depth sensing for fruit localization and targeted picking on NVIDIA Jetson edge hardware.",
+            "keyComponents": [
+                "ROS 1",
+                "YOLOv8",
+                "NVIDIA Jetson Nano / Xavier",
+                "Python",
+                "OpenCV",
+                "Intel RealSense D435",
+                "Robotic Manipulation",
+                "Autonomous Navigation"
+            ],
+            "outcomes": [
+                "Achieved 87% object detection accuracy using YOLOv8",
+                "Integrated depth sensing for real-time fruit localization",
+                "Developed ROS-based coordination between sensing and robotic control",
+                "Led the project team across mechanical, electrical and software integration"
+            ]
+        },
+
+        {
+            "name": "Smart Waste Segregation Bin",
+            "period": "Project Leader & Presenter · ABV-IIITM Gwalior · Nov 2025",
+            "image": "assets/images/pflo/Smart Bin.jpg",
+            "description": "Built a CNN-based waste classification and segregation system designed to identify waste materials and sort them in real time through an automated mechanism. The system combines computer vision, Arduino control, ultrasonic sensing and servo-based actuation.",
+            "keyComponents": [
+                "CNN",
+                "TensorFlow",
+                "OpenCV",
+                "Arduino",
+                "Ultrasonic Sensors",
+                "Servo Actuators"
+            ],
+            "outcomes": [
+                "Real-time waste classification and sorting",
+                "Automated servo-based segregation mechanism",
+                "Ultrasonic monitoring for bin fill-level awareness",
+                "Presented the project as Project Leader at ABV-IIITM Gwalior"
+            ]
+        },
+
+        {
+            "name": "Plastic Sand Brick",
+            "period": "Member & Presenter · Aug – Oct 2025",
+            "image": "assets/images/pflo/eco-plastic-sand-brick.jpg",
+            "description": "Contributed to the development of a sustainable brick mix using recycled plastic and sand. The project focused on material selection, mix design and evaluation of structural performance through compression testing against applicable IS standards.",
+            "keyComponents": [
+                "Recycled Plastic",
+                "Sand",
+                "Mix Design",
+                "Compression Testing",
+                "IS Standards",
+                "Sustainable Manufacturing"
+            ],
+            "outcomes": [
+                "Developed a sustainable construction-material concept using recycled plastic",
+                "Evaluated structural performance through compression testing",
+                "Applied material and manufacturing principles to waste-reduction objectives"
+            ]
+        },
+
+        {
+            "name": "Low Cost Product Counting Machine",
+            "period": "Industrial Project · VSR Private Limited",
+            "image": "assets/images/pflo/low cost product counting.jpeg",
+            "description": "Developed as an industrial project during an internship at VSR Private Limited, a press and fabrication industry. Contributed to problem identification, brainstorming, hardware design, team leadership and system assembly for a low-cost automated conveyor-based product counting solution.",
+            "keyComponents": [
+                "ESP32 Controller",
+                "Nextion Touch Display",
+                "Through-Beam Photoelectric Sensor",
+                "24V DC Geared Motor",
+                "BTS7960 Motor Driver",
+                "24V SMPS",
+                "Conveyor Mechanism"
+            ],
+            "outcomes": [
+                "Automated product counting on a conveyor system",
+                "Touchscreen-based product and quantity selection",
+                "Automatic conveyor stop when the target quantity is reached",
+                "Designed and assembled the hardware while leading the project team"
+            ]
+        },
+
+        {
+            "name": "Product Data Dashboard Generator",
+            "period": "Data Management & Customer-Facing Solution",
+            "image": "assets/images/pflo/Dashboard generator.png",
+            "description": "Developed a customer-facing product data dashboard that uses structured product and purchase information to generate an accessible view of a customer's purchases. The system is designed to make purchase information easier to access and improve transparency throughout the post-purchase experience.",
+            "keyComponents": [
+                "JSON-Based Product Data",
+                "Purchase Data Management",
+                "Barcode Scanner Integration",
+                "Automated Data Processing",
+                "Dynamic Dashboard Generation",
+                "Web-Based Dashboard Interface"
+            ],
+            "outcomes": [
+                "Provides customers with easy access to their purchase information",
+                "Improves transparency in the customer purchase experience",
+                "Reduces dependency on manual purchase-data communication",
+                "Creates a more convenient post-purchase information interface",
+                "Strengthens customer–client relationships through accessible purchase information"
+            ]
+        }
+    ],
+
+    "experience": [
+        {
+            "company": "Axis Global Automation – Coimbatore, Tamil Nadu",
+            "role": "Robotics Intern",
+            "period": "Jun – Jul 2024",
+            "image": "assets/images/pflo/axis-global.jpg",
+            "description": "Gained hands-on experience with Yaskawa six-axis industrial robots in an industrial automation environment. Worked with robot programming and MotoSim simulation, including pick-and-place configuration, motion-path setup and end-effector verification.",
+            "tools": [
+                "Yaskawa 6-Axis Robot",
+                "MotoSim",
+                "PLC Fundamentals",
+                "Robot Programming",
+                "Pick-and-Place",
+                "Motion Control",
+                "Industrial Automation",
+                "Safety Systems"
+            ],
+            "responsibilities": [
+                "Assisted with robot programming and simulation",
+                "Configured pick-and-place operations and motion paths",
+                "Verified end-effector operation",
+                "Learned collision-avoidance zones and robot safety practices"
+            ]
+        },
+
+        {
+            "company": "VSR Private Limited (PKM Group)",
+            "role": "Quality Inspector Intern",
+            "period": "2024",
+            "image": "assets/images/pflo/VSR intern.png",
+            "description": "Gained practical exposure to press and fabrication industry workflows with a focus on dimensional inspection, manufacturing quality and technical problem identification. Worked with precision measurement and quality documentation while contributing to the development of a low-cost product counting machine.",
+            "tools": [
+                "Quality Inspection",
+                "Vernier Calipers",
+                "Micrometers",
+                "Height Gauge",
+                "Gauge Blocks",
+                "Dimensional Inspection",
+                "NCR Reporting",
+                "Fabrication Workflows"
+            ],
+            "responsibilities": [
+                "Performed dimensional inspection against drawing requirements",
+                "Identified manufacturing and quality issues",
+                "Supported quality documentation and NCR reporting",
+                "Contributed to hardware design, brainstorming and assembly of the product counting machine",
+                "Led the project team while software coding was handled by team members"
+            ]
+        }
+    ],
+
+    "conference": {
+        "title": "Effect of Alkali Treatment and Silver Nitrate on Physico-Chemical, Tensile and Morphological Properties of Similax Zeylanica Plant Fibers",
+        "conference": "International Conference on Sustainable Bio-Materials 2025 (ICSEBM 2025)",
+        "venue": "Indian Institute of Technology Madras (IIT Madras)",
+        "date": "03-02-2024",
+        "image": "assets/images/pflo/iitmadras2.jpeg"
+    },
+
+    "certifications": [
+        {
+            "name": "Fundamentals of Pneumatics",
+            "issuer": "SMC International",
+            "year": "2025"
+        },
+
+        {
+            "name": "Internet of Things",
+            "issuer": "Quantanics",
+            "year": "2024"
+        },
+
+        {
+            "name": "Prompt Engineering",
+            "issuer": "Alison",
+            "year": "2025"
+        },
+
+        {
+            "name": "PLC Programming",
+            "issuer": "Indwell Automation",
+            "year": "2025"
+        },
+
+        {
+            "name": "AI Coder: Claude Code & Coding Agent Course",
+            "issuer": "Udemy",
+            "year": "2026",
+            "description": "AI-assisted development & automation scripting"
+        }
+    ],
+
+    "events": [
+        {
+            "name": "Smart Waste Segregation Bin — 36-Hour National Hackathon",
+            "date": "November 2025",
+            "venue": "ABV-IIITM Gwalior, Madhya Pradesh",
+            "role": "Project Leader & Presenter",
+            "image": "assets/images/pflo/IIITM Gwalior.jpeg",
+            "description": "Presented the Smart Waste Segregation Bin during a 36-hour national hackathon at ABV-IIITM Gwalior. The project demonstrated an automated waste classification and segregation approach combining computer vision with embedded control.",
+            "highlights": [
+                "36-hour national hackathon",
+                "Project leadership and technical presentation",
+                "Smart waste classification and segregation",
+                "Computer vision and embedded automation"
+            ]
+        },
+
+        {
+            "name": "ISRO Space Expo 2024 — Presenter",
+            "date": "October 7–9, 2024",
+            "venue": "ISRO Propulsion Complex, Mahendragiri",
+            "role": "Technical Presenter",
+            "image": "assets/images/pflo/isro-1.jpg.jpeg",
+            "description": "Served as a presenter explaining cryogenic engine working principles to students and visitors during the ISRO Space Expo. The experience involved communicating complex aerospace engineering concepts to diverse audiences."
+        },
+
+        {
+            "name": "International Conference on Sustainable Bio-Materials — IIT Madras",
+            "date": "2024",
+            "venue": "Indian Institute of Technology Madras",
+            "role": "Conference Presenter",
+            "image": "assets/images/pflo/iitmadras2.jpeg",
+            "description": "Presented research work on natural fiber properties and material characterization, focusing on the effects of alkali treatment and silver nitrate on the physico-chemical, tensile and morphological properties of Similax Zeylanica plant fibers."
+        },
+
+        {
+            "name": "AAA College of Engineering Hackathon",
+            "date": "National-Level Competition",
+            "venue": "AAA College of Engineering",
+            "role": "Participant",
+            "description": "Participated in a national-level hackathon involving development of an AI-based online examination proctoring concept focused on real-time face detection, identity verification and suspicious-activity monitoring."
+        },
+
+        {
+            "name": "Thiagarajar College of Engineering — Technical Presentation",
+            "date": "2024",
+            "venue": "Thiagarajar College of Engineering",
+            "role": "Technical Presenter",
+            "description": "Delivered a technical presentation on autonomous automobile systems with emphasis on sensor integration, control strategies and real-world implementation challenges."
+        }
+    ],
+
+    "contact": {
+        "phone": "+91 9345888642",
+        "email": "sastiramanathan07@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/sasti07"
+    }
+}
